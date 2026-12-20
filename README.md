@@ -67,3 +67,4 @@ Click on  Print  button to print the webpage.
 Click on  Reset  button to reset the webpage.
 
 # RESULT
+<img width="916" height="842" alt="image" src="https://github.com/user-attachments/assets/41ce30ce-da60-4581-9653-7e98a40aca6d" />
